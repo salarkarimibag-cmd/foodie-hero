@@ -2,12 +2,6 @@
 
 A modern and responsive food landing page built with **React** and **Tailwind CSS**. The project features a clean hero section, responsive navigation, mobile menu, and smooth interactive UI.
 
-## 🖥️ Live Demo
-
-[View Demo](https://YOUR_DEMO_LINK)
-
----
-
 ## 📸 Screenshot
 
 ![Foodie Hero Preview](./src/assets/images/photo-1547592180-85f173990554.jpg)
